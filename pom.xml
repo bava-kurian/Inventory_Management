@@ -11,12 +11,12 @@
     <packaging>pom</packaging>
 
     <modules>
-<!--        <module>api-gateway</module>-->
-<!--        <module>discovery-service</module>-->
-<!--        <module>auth-service</module>-->
+        <module>api-gateway</module>
+        <module>discovery-service</module>
+        <module>auth-service</module>
         <module>product-service</module>
-<!--        <module>inventory-service</module>-->
-<!--        <module>order-service</module>-->
+        <module>inventory-service</module>
+        <module>order-service</module>
     </modules>
 
     <parent>
